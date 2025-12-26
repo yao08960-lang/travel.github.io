@@ -1,0 +1,215 @@
+<!-- 意大利旅行页面 - italy.html -->
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>義大利浪漫之旅 | 世界之旅</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* 自定义样式 */
+
+        .italy-hero {
+            height: 70vh;
+            background: linear-gradient(rgba(24, 154, 209, 0.3), rgba(0,0,0,0.3)),
+                        url('https://images.unsplash.com/photo-1533676802871-eca1ae998cd5') center/cover;
+            position: relative;
+            margin-top: 76px;
+        }
+        
+        .experience-card {
+            transition: transform 0.3s;
+            border: none;
+            overflow: hidden;
+        }
+        
+        .experience-card:hover {
+            transform: perspective(1000px) rotateX(5deg) rotateY(0) scale(1.03);
+        }
+        
+        .region-section {
+            background: #f8f9fa;
+            padding: 4rem 0;
+        }
+        
+        .culinary-badge {
+            background: #e63946 !important;
+            color: white !important;
+        }
+        
+        .timeline {
+            border-left: 3px solid #e63946;
+            padding-left: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="./index (1).html">
+                <img src="./logo.jpg" alt="logo" class="brand-logo me-2">
+                世界之旅
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="./index (1).html">首頁</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="./italy (1).html">義大利</a></li>
+                    <!-- 其他国家链接 -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 页首大图 -->
+    <header class="italy-hero text-white">
+        <div class="container h-100 d-flex align-items-center">
+            <div class="text-center w-100">
+                <h1 class="display-3 fw-bold mb-4">發現義大利</h1>
+                <p class="lead fs-4">藝術、美食與歷史的完美交融</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- 特色亮点 -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-3">
+                    <div class="p-3 border rounded">
+                        <i class="fas fa-utensils fa-3x text-danger mb-3"></i>
+                        <h4>美食天堂</h4>
+                        <p>品嚐正宗義大利麵與葡萄酒</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="p-3 border rounded">
+                        <i class="fas fa-university fa-3x text-warning mb-3"></i>
+                        <h4>藝術殿堂</h4>
+                        <p>探索文藝復興發源地</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="p-3 border rounded">
+                        <i class="fas fa-archway fa-3x text-success mb-3"></i>
+                        <h4>歷史遺跡</h4>
+                        <p>走訪古羅馬帝國遺址</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="p-3 border rounded">
+                        <i class="fas fa-umbrella-beach fa-3x text-info mb-3"></i>
+                        <h4>海岸風情</h4>
+                        <p>阿馬爾菲海岸浪漫之旅</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 文化體驗 -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">經典體驗</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card experience-card h-100">
+                        <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401" class="card-img-top" alt="威尼斯">
+                        <div class="card-body">
+                            <h5 class="card-title">威尼斯貢多拉</h5>
+                            <p class="card-text">穿梭水都運河的浪漫旅程</p>
+                            <span class="badge culinary-badge">特色體驗</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card experience-card h-100">
+                        <img src="https://images.unsplash.com/photo-1610041321327-b794c052db27" class="card-img-top" alt="佛羅倫斯">
+                        <div class="card-body">
+                            <h5 class="card-title">佛羅倫斯藝術</h5>
+                            <p class="card-text">烏菲茲美術館大師作品鑑賞</p>
+                            <span class="badge bg-dark">藝術之旅</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card experience-card h-100">
+                        <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5" class="card-img-top" alt="羅馬">
+                        <div class="card-body">
+                            <h5 class="card-title">羅馬古蹟巡禮</h5>
+                            <p class="card-text">探訪鬥獸場與萬神殿</p>
+                            <span class="badge bg-secondary">歷史遺產</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 地區指南 -->
+    <section class="region-section py-5">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-6">
+                    <h2 class="mb-4">精選地區指南</h2>
+                    <div class="timeline">
+                        <div class="mb-4">
+                            <h5>托斯卡納</h5>
+                            <p class="text-muted">葡萄酒莊與中世紀小鎮</p>
+                        </div>
+                        <div class="mb-4">
+                            <h5>五漁村</h5>
+                            <p class="text-muted">彩色山城與海岸步道</p>
+                        </div>
+                        <div class="mb-4">
+                            <h5>西西里島</h5>
+                            <p class="text-muted">火山景觀與古希臘遺跡</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="video-container shadow-lg">
+                        <div class="ratio ratio-16x9">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/2b2gJu-g3qE?si=3MRGamocC4rQix-v" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // 动态加载美食数据
+        document.addEventListener('DOMContentLoaded', function() {
+            const foods = [
+                { name: '披薩', origin: '拿坡里', icon: 'fas fa-pizza-slice' },
+                { name: '義大利麵', origin: '羅馬', icon: 'fas fa-pasta' },
+                { name: '冰淇淋', origin: '佛羅倫斯', icon: 'fas fa-ice-cream' },
+                { name: '咖啡', origin: '威尼斯', icon: 'fas fa-coffee' }
+            ];
+
+            const foodList = document.createElement('div');
+            foodList.className = 'row g-3 mt-3';
+            
+            foods.forEach(food => {
+                const col = document.createElement('div');
+                col.className = 'col-6 col-md-3';
+                col.innerHTML = `
+                    <div class="text-center p-2 border rounded bg-white">
+                        <i class="${food.icon} fa-2x text-danger mb-2"></i>
+                        <h6>${food.name}</h6>
+                        <small class="text-muted">${food.origin}</small>
+                    </div>
+                `;
+                foodList.appendChild(col);
+            });
+
+            document.querySelector('.region-section').appendChild(foodList);
+        });
+    </script>
+</body>
+</html>

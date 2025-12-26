@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+
+<!-- 新西兰旅行模块开始 -->
+<section id="new-zealand-travel" class="nz-travel">
+    <!-- 顶部导航栏 -->
+    <nav class="nz-navbar">
+      <ul class="nav-links">
+        <li><a href="./index (1).html">首页</a></li>
+        <li><a href="#attractions">景点</a></li>
+        <li><a href="#food">美食</a></li>
+        <li><a href="#tips">贴士</a></li>
+      </ul>
+    </nav>
+  
+    <!-- 英雄头部 -->
+    <div id="hero" class="hero-section">
+      <div class="hero-content">
+        <h1>探索纯净紐西蘭</h1>
+        <p>自然与冒险的完美融合</p>
+        <a href="#attractions" class="cta-btn">开始探索</a>
+      </div>
+    </div>
+  
+    <!-- 景点介绍 -->
+    <div id="attractions" class="attractions-section">
+      <h2 class="section-title">必去景点</h2>
+      <div class="attraction-cards">
+        <div class="card">
+          <img src="https://picsum.photos/300/200?random=1" alt="皇后镇">
+          <h3>皇后镇</h3>
+          <p>冒险之都，体验蹦极与冰川徒步</p>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/300/200?random=2" alt="米尔福德峡湾">
+          <h3>米尔福德峡湾</h3>
+          <p>世界第八大奇迹，乘船欣赏壮丽峡湾</p>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/300/200?random=3" alt="奥克兰">
+          <h3>奥克兰</h3>
+          <p>千帆之都，感受城市与海洋的交融</p>
+        </div>
+      </div>
+    </div>
+  
+    <!-- 美食推荐 -->
+    <div id="food" class="food-section">
+      <h2 class="section-title">特色美食</h2>
+      <div class="food-list">
+        <div class="food-item">
+          <img src="https://picsum.photos/200/150?random=4" alt="炸鱼薯条">
+          <h3>炸鱼薯条</h3>
+          <p>新西兰人最爱的街头美食</p>
+        </div>
+        <div class="food-item">
+          <img src="https://picsum.photos/200/150?random=5" alt="蜂蜜">
+          <h3>麦卢卡蜂蜜</h3>
+          <p>世界闻名的天然养生佳品</p>
+        </div>
+        <div class="food-item">
+          <img src="https://picsum.photos/200/150?random=6" alt="肉馅派">
+          <h3>肉馅派</h3>
+          <p>经典的新西兰快餐选择</p>
+        </div>
+      </div>
+    </div>
+  
+    <!-- 旅行贴士 -->
+    <div id="tips" class="tips-section">
+      <h2 class="section-title">旅行小贴士</h2>
+      <ul class="tips-list">
+        <li>最佳旅行时间：12月-2月（夏季）</li>
+        <li>货币：新西兰元，建议提前兑换</li>
+        <li>交通：租车自驾是探索的最佳方式</li>
+        <li>语言：英语和毛利语</li>
+      </ul>
+    </div>
+  
+    <!-- 页脚 -->
+    <footer class="nz-footer">
+      <p>© 2025 新西兰旅游 | 设计：05_yaocong</p>
+    </footer>
+  </section>
+  <!-- 新西兰旅行模块结束 -->
+  
+  <!-- 模块所需CSS样式 -->
+  <style>
+    /* 全局样式 */
+    :root {
+      --primary-color: #00a8e8;
+      --secondary-color: #4ecdc4;
+      --bg-color: #f7fff7;
+      --text-color: #333;
+    }
+  
+    .nz-travel {
+      font-family: 'Arial', sans-serif;
+      line-height: 1.6;
+      color: var(--text-color);
+    }
+  
+    /* 导航栏 */
+    .nz-navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      z-index: 1000;
+    }
+  
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      padding: 1rem;
+      list-style: none;
+    }
+  
+    .nav-links li {
+      margin: 0 1rem;
+    }
+  
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-color);
+      font-weight: 500;
+    }
+  
+    .nav-links a:hover {
+      color: var(--primary-color);
+    }
+  
+    /* 英雄区域 */
+    .hero-section {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                  url('https://picsum.photos/1920/1080?random=7');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+  
+    .hero-content h1 {
+      font-size: 3rem;
+      margin-bottom: 1.5rem;
+    }
+  
+    .cta-btn {
+      display: inline-block;
+      padding: 1rem 2rem;
+      background: var(--primary-color);
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 1rem;
+      transition: transform 0.3s;
+    }
+  
+    .cta-btn:hover {
+      transform: translateY(-2px);
+    }
+  
+    /* 通用 sections 样式 */
+    .section-title {
+      text-align: center;
+      padding: 2rem;
+      font-size: 2.5rem;
+      color: var(--secondary-color);
+    }
+  
+    /* 景点卡片 */
+    .attraction-cards {
+      display: flex;
+      justify-content: space-around;
+      padding: 2rem;
+      flex-wrap: wrap;
+    }
+  
+    .card {
+      width: 30%;
+      margin: 1rem;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+  
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 5px;
+      margin-bottom: 1rem;
+    }
+  
+    /* 美食列表 */
+    .food-section {
+      background: var(--bg-color);
+    }
+  
+    .food-list {
+      display: flex;
+      justify-content: space-around;
+      padding: 2rem;
+      flex-wrap: wrap;
+    }
+  
+    .food-item {
+      text-align: center;
+      margin: 1rem;
+    }
+  
+    .food-item img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin-bottom: 0.5rem;
+    }
+  
+    /* 贴士列表 */
+    .tips-list {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+  
+    .tips-list li {
+      margin: 1rem 0;
+      font-size: 1.1rem;
+      list-style: none;
+      position: relative;
+    }
+  
+    .tips-list li:before {
+      content: "\2022";
+      color: var(--primary-color);
+      font-weight: bold;
+      display: inline-block;
+      width: 1em;
+      margin-left: -1em;
+    }
+  
+    /* 页脚 */
+    .nz-footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #333;
+      color: white;
+    }
+  
+    /* 响应式调整 */
+    @media (max-width: 768px) {
+      .nav-links {
+        flex-direction: column;
+        text-align: center;
+        padding: 0.5rem;
+      }
+  
+      .nav-links li {
+        margin: 0.5rem 0;
+      }
+  
+      .card, .food-item {
+        width: 80%;
+      }
+    }
+  </style>
+  
+  <!-- 平滑滚动JS -->
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>

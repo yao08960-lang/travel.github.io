@@ -1,0 +1,193 @@
+<!-- 日本旅行页面 - japan.html -->
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日本深度之旅 | 世界之旅</title>
+    <link href="./bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* 自定义样式 */
+        .japan-hero {
+            height: 70vh;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+                        url('https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3') center/cover;
+            position: relative;
+            margin-top: 76px;
+        }
+        
+        .culture-card {
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .culture-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        
+        .season-section {
+            background: url('https://images.unsplash.com/photo-1545569341-9eb8b30979d9') center/cover;
+            padding: 4rem 0;
+        }
+        
+        .video-container {
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        
+        .highlight-icon {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 (需与主站一致) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="./index (1).html">
+                <img src="./logo.jpg" alt="Logo" class="brand-logo me-2">
+                世界之旅
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="./index (1).html">首頁</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="./jp (1).html">日本</a></li>
+                    <!-- 其他国家链接 -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 页首大图 -->
+    <header class="japan-hero text-white">
+        <div class="container h-100 d-flex align-items-center">
+            <div class="text-center w-100">
+                <h1 class="display-3 fw-bold mb-4">探索日本之美</h1>
+                <p class="lead fs-4">穿越古今的文化之旅</p>
+            </div>
+        </div>
+    </header>
+
+    
+
+    <!-- 文化体验 -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">深度文化体验</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card culture-card h-100">
+                        <img src="./jp1.png" class="card-img-top" alt="和服体验">
+                        <div class="card-body">
+                            <h5 class="card-title">京都和服体验</h5>
+                            <p class="card-text">专业着装师为您打造传统造型，清水寺周边拍摄</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card culture-card h-100">
+                        <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9" class="card-img-top" alt="茶道">
+                        <div class="card-body">
+                            <h5 class="card-title">茶道研习</h5>
+                            <p class="card-text">茶道大师亲自指导，体验正宗侘寂美学</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card culture-card h-100">
+                        <img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df" class="card-img-top" alt="忍者">
+                        <div class="card-body">
+                            <h5 class="card-title">忍者道场</h5>
+                            <p class="card-text">甲贺流忍者后裔传授古武术技巧</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 四季美景 -->
+    <section class="season-section text-white py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2 class="mb-4">四季物语</h2>
+                    <div class="accordion" id="seasonAccordion">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#spring">
+                                    春 · 樱花前线
+                                </button>
+                            </h3>
+                            <div id="spring" class="accordion-collapse collapse show" data-bs-parent="#seasonAccordion">
+                                <div class="accordion-body">
+                                    <p>三月下旬至四月上旬，从九州到北海道的追樱之旅...</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 其他季节内容 -->
+                    </div>
+                </div>
+                <div class="col-md-6 mt-4 mt-md-0">
+                    <div class="video-container">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/CxuiFNYnEr4" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="./bootstrap.bundle.min.js"></script>
+    <script>
+        // 动态加载季节内容
+        document.addEventListener('DOMContentLoaded', function() {
+            const seasons = [
+                {
+                    id: 'summer',
+                    title: '夏 · 花火大会',
+                    content: '七月至八月，各地举办超过300场花火大会...'
+                },
+                {
+                    id: 'autumn',
+                    title: '秋 · 红叶狩',
+                    content: '十月至十一月，从北海道至九州的枫叶美景...'
+                },
+                {
+                    id: 'winter',
+                    title: '冬 · 雪国物语',
+                    content: '十二月到二月，北海道滑雪与温泉的完美组合...'
+                }
+            ];
+
+            const accordion = document.getElementById('seasonAccordion');
+            
+            seasons.forEach(season => {
+                const item = document.createElement('div');
+                item.className = 'accordion-item';
+                item.innerHTML = `
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" 
+                            data-bs-toggle="collapse" data-bs-target="#${season.id}">
+                            ${season.title}
+                        </button>
+                    </h3>
+                    <div id="${season.id}" class="accordion-collapse collapse" 
+                        data-bs-parent="#seasonAccordion">
+                        <div class="accordion-body">
+                            <p>${season.content}</p>
+                        </div>
+                    </div>
+                `;
+                accordion.appendChild(item);
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cocoyao旅行网</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        nav {
+            background-color: #2c3e50;
+            padding: 20px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.2em;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #3498db;
+        }
+
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                        url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+            margin-top: 60px;
+        }
+
+        .hero h1 {
+            font-size: 3.5em;
+            margin-bottom: 20px;
+        }
+
+        .countries {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            padding: 50px 10%;
+            background-color: #f9f9f9;
+        }
+
+        .country-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .country-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .country-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .card-content p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+        }
+
+
+         /* 联系栏 */
+        .contact-bar {
+            background-color: #2c3e50;
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .contact-info {
+            margin: 1rem 0;
+            font-size: 1.1rem;
+        }
+
+        /* WhatsApp按钮 */
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            background-color: #25D366;
+            color: white !important;
+            padding: 1rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            margin-top: 1rem;
+            transition: background-color 0.3s;
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+        }
+
+        a.float-whatsapp {
+            text-decoration: none;
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background-color: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 1200px) {
+            .countries {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .countries {
+                grid-template-columns: 1fr;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul li {
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#home">首頁</a></li>
+            <li><a href="#countries">國家介紹</a></li>
+            <li><a href="#contact">聯絡我們</a></li>
+        
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>探索世界之美</h1>
+        <p>發現四個令人驚嘆的旅行目的地</p>
+    </section>
+
+    <section class="countries" id="countries">
+        <div class="country-card">
+            <img src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be" alt="日本">
+            <div class="card-content">
+                <h3>日本</h3>
+                <p>探索古老傳統與現代科技的完美融合，從京都的寺廟到東京的霓虹燈，體驗獨特的日本文化。</p>
+                <a href="./jp (1).html" class="btn" onclick="showAlert('日本')">了解更多</a>
+            </div>
+        </div>
+
+        <div class="country-card">
+            <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9" alt="義大利">
+            <div class="card-content">
+                <h3>義大利</h3>
+                <p>漫步在浪漫的威尼斯水都，品嚐道地的義大利美食，感受文藝復興時期的藝術瑰寶。</p>
+                <a href="./italy (1).html" class="btn" onclick="showAlert('義大利')">了解更多</a>
+            </div>
+        </div>
+
+        <div class="country-card">
+            <img src="https://images.unsplash.com/photo-1533929736458-ca588d08c8be" alt="紐西蘭">
+            <div class="card-content">
+                <h3>紐西蘭</h3>
+                <p>探訪中土世界的壯麗景色，體驗刺激的戶外活動，感受大自然的純淨與美好。</p>
+                <a href="./new-zealand (1).html" class="btn" onclick="showAlert('紐西蘭')">了解更多</a>
+            </div>
+        </div>
+
+        <div class="country-card">
+            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963" alt="秘魯">
+            <div class="card-content">
+                <h3>秘魯</h3>
+                <p>探訪神秘的馬丘比丘，漫步在印加帝國的遺跡中，體驗安第斯山脈的獨特文化。</p>
+                <a href="./peru (1).html" class="btn" onclick="showAlert('秘魯')">了解更多</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+
+        <section class="contact-bar" id="contact">
+            <div class="contact-info">
+                <h2>立即查詢</h2>
+                <p><i class="fas fa-map-marker-alt"></i> 服務範圍：全香港地區</p>
+                <p><i class="fas fa-phone"></i> 電話：<a href="tel:85255435069" style="color:white;">5543 5069</a></p>
+            </div>
+            <a href="https://wa.me/85255435069" class="whatsapp-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> WhatsApp即時聯絡
+            </a>
+        </section>
+    
+        <a href="https://wa.me/85255435069" class="float-whatsapp" target="_blank">
+            <i class="fa fa-whatsapp"></i>
+        </a>
+
+        <p>&copy; 2025 四国之旅 cocoyao版權所有</p>
+
+    </footer>
+
+    <script>
+        function showAlert(country) {
+            // alert(`即將帶您前往${country}的詳細頁面！`);
+            // 這裡可以添加實際的頁面跳轉邏輯
+        }
+     
+        // 平滑滾動效果
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // 導航欄滾動效果
+        window.addEventListener('scroll', function() {
+            let nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.style.backgroundColor = 'rgba(44, 62, 80, 0.9)';
+            } else {
+                nav.style.backgroundColor = '#2c3e50';
+            }
+        });
+    </script>
+</body>
+</html>
